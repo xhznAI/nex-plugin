@@ -790,6 +790,14 @@
       },
       "versions": [
         {
+          "version": "0.4.4",
+          "publishTimestamp": 1796134156,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {}
+        },
+        {
           "version": "0.4.3",
           "publishTimestamp": 1795992862,
           "source": {
@@ -1047,13 +1055,23 @@
         "en": "DeepSeek Harness officially recommended context insight and management plugin provides a context browser, context trends, a multi-agent collaboration view, key context event insights, cross-session statistics, and tool call and command activity, giving you a complete picture of context composition, token usage, and evolution.",
         "zh": "DeepSeek Harness官方推荐的上下文洞察与管理插件：提供上下文浏览器、上下文趋势、多Agent协作视图、关键上下文事件透视、跨会话统计，以及工具调用与命令动态，全面掌握上下文构成、Token使用与演变。"
       },
-      "icon": "https://cdn.jsdelivr.net/npm/dsh-context@0.89.0/icon.svg",
+      "icon": "https://cdn.jsdelivr.net/npm/dsh-context@0.90.0/icon.svg",
       "author": "bowenliang123",
       "homepage": "https://github.com/bowenliang123/dsh-context",
       "repository": {
         "url": "https://github.com/bowenliang123/dsh-context"
       },
       "versions": [
+        {
+          "version": "0.90.0",
+          "publishTimestamp": 1796087439,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.3"
+          }
+        },
         {
           "version": "0.89.0",
           "publishTimestamp": 1796024487,
@@ -2747,6 +2765,36 @@
       },
       "versions": [
         {
+          "version": "0.9.95",
+          "publishTimestamp": 1796130540,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.9.94",
+          "publishTimestamp": 1796047843,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.9.93",
+          "publishTimestamp": 1796037948,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.9.92",
           "publishTimestamp": 1795873282,
           "source": {
@@ -4374,6 +4422,16 @@
       },
       "versions": [
         {
+          "version": "0.5.58",
+          "publishTimestamp": 1796063367,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.5.57",
           "publishTimestamp": 1795977143,
           "source": {
@@ -5401,16 +5459,26 @@
         "zh": "dsh-zotero"
       },
       "description": {
-        "en": "Zotero plugin for DeepSeek Harness: search and read papers in conversation, audit the literature trail, and browse the literature panel for citations and approved writes.",
-        "zh": "DeepSeek Harness 的本地 Zotero 插件：在对话中检索文献并核对文献轨迹，在文献面板里浏览全库、复制引用并受审批写入。"
+        "en": "Core component: connects to the local Zotero library. In chat, the agent searches library items, locates source passages, checks reference lists against the library, and exports citations; the Literature Trail at the top of the session records search criteria, source passages, and exports. Write access must be enabled in settings, and each submission requires session approval.",
+        "zh": "插件主体：连接本机 Zotero 文献库。Agent 在对话中检索条目、定位原文片段、核对参考文献并导出引用；会话顶部的文献轨迹记录查询条件、出处与导出结果。写入需在设置中开启，每次提交前经会话审批。"
       },
-      "icon": "https://cdn.jsdelivr.net/npm/dsh-zotero@1.5.0/docs/images/icon.png",
+      "icon": "https://cdn.jsdelivr.net/npm/dsh-zotero@1.6.0-alpha.1/docs/images/icon.png",
       "author": "Wenjie Xu",
       "homepage": "https://github.com/Vncntvx/dsh-zotero#readme",
       "repository": {
         "url": "https://github.com/Vncntvx/dsh-zotero"
       },
       "versions": [
+        {
+          "version": "1.6.0-alpha.1",
+          "publishTimestamp": 1796123045,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-alpha.3 <0.3.0"
+          }
+        },
         {
           "version": "1.5.0",
           "publishTimestamp": 1795332481,
