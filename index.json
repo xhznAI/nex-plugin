@@ -440,12 +440,36 @@
         "en": "Describe a small game, play it in the right sidebar, and swap its art for your own generated assets.",
         "zh": "说一句话做出能玩的小游戏，在右栏试玩，再换上你自己生成的美术。"
       },
-      "icon": "https://cdn.jsdelivr.net/npm/@zseven-w/dsh-game-studio@0.1.0-rc.6/icon.svg",
+      "icon": "https://cdn.jsdelivr.net/npm/@zseven-w/dsh-game-studio@0.1.0-rc.9/icon.svg",
       "homepage": "https://github.com/ZSeven-W/dsh-game-studio#readme",
       "repository": {
         "url": "https://github.com/ZSeven-W/dsh-game-studio"
       },
       "versions": [
+        {
+          "version": "0.1.0-rc.9",
+          "publishTimestamp": 1796380629,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {}
+        },
+        {
+          "version": "0.1.0-rc.8",
+          "publishTimestamp": 1796378323,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {}
+        },
+        {
+          "version": "0.1.0-rc.7",
+          "publishTimestamp": 1796371408,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {}
+        },
         {
           "version": "0.1.0-rc.6",
           "publishTimestamp": 1795025443,
@@ -789,6 +813,14 @@
         "directory": "ds-bot"
       },
       "versions": [
+        {
+          "version": "0.4.7",
+          "publishTimestamp": 1796401212,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {}
+        },
         {
           "version": "0.4.6",
           "publishTimestamp": 1796280733,
@@ -2782,7 +2814,7 @@
         "en": "dsh-free-search"
       },
       "description": {
-        "en": "Free web search for DeepSeek Harness: 42 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/"
+        "en": "Free web search for DeepSeek Harness: 44 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/"
       },
       "icon": "https://avatars.githubusercontent.com/u/175344510?v=4",
       "homepage": "https://github.com/DDDMUC/dsh-free-search#readme",
@@ -2790,6 +2822,36 @@
         "url": "https://github.com/DDDMUC/dsh-free-search"
       },
       "versions": [
+        {
+          "version": "0.9.99",
+          "publishTimestamp": 1796410885,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.9.98",
+          "publishTimestamp": 1796405348,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.9.97",
+          "publishTimestamp": 1796387353,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
         {
           "version": "0.9.95",
           "publishTimestamp": 1796130540,
@@ -4195,6 +4257,7 @@
           "serply",
           "outcrawl",
           "specstream",
+          "tapline",
           "search",
           "free",
           "brave",
