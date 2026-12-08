@@ -1123,13 +1123,23 @@
         "en": "DeepSeek Harness officially recommended context insight and management plugin provides a context browser, context trends, a multi-agent collaboration view, key context event insights, cross-session statistics, and tool call and command activity, giving you a complete picture of context composition, token usage, and evolution.",
         "zh": "DeepSeek Harness官方推荐的上下文洞察与管理插件：提供上下文浏览器、上下文趋势、多Agent协作视图、关键上下文事件透视、跨会话统计，以及工具调用与命令动态，全面掌握上下文构成、Token使用与演变。"
       },
-      "icon": "https://cdn.jsdelivr.net/npm/dsh-context@0.91.0/icon.svg",
+      "icon": "https://cdn.jsdelivr.net/npm/dsh-context@0.91.1/icon.svg",
       "author": "bowenliang123",
       "homepage": "https://github.com/bowenliang123/dsh-context",
       "repository": {
         "url": "https://github.com/bowenliang123/dsh-context"
       },
       "versions": [
+        {
+          "version": "0.91.1",
+          "publishTimestamp": 1796692498,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.4"
+          }
+        },
         {
           "version": "0.91.0",
           "publishTimestamp": 1796498109,
@@ -2853,6 +2863,26 @@
       },
       "versions": [
         {
+          "version": "1.0.1",
+          "publishTimestamp": 1796722379,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796711614,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
+        {
           "version": "0.9.100",
           "publishTimestamp": 1796498014,
           "source": {
@@ -4551,6 +4581,16 @@
       },
       "versions": [
         {
+          "version": "0.5.63",
+          "publishTimestamp": 1796668363,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.5.62",
           "publishTimestamp": 1796581934,
           "source": {
@@ -5629,13 +5669,23 @@
       "description": {
         "en": "DeepSeek Harness plugin for Zotero libraries. AI-native research workbench for finding and reading papers in chat, checking source passages in the Literature Trail, and browsing and citing papers in the Literature Panel."
       },
-      "icon": "https://cdn.jsdelivr.net/npm/dsh-zotero@1.6.0-alpha.2/docs/images/icon.png",
+      "icon": "https://cdn.jsdelivr.net/npm/dsh-zotero@1.6.0-alpha.3/docs/images/icon.png",
       "author": "Wenjie Xu",
       "homepage": "https://github.com/Vncntvx/dsh-zotero#readme",
       "repository": {
         "url": "https://github.com/Vncntvx/dsh-zotero"
       },
       "versions": [
+        {
+          "version": "1.6.0-alpha.3",
+          "publishTimestamp": 1796720553,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-alpha.4 <0.3.0"
+          }
+        },
         {
           "version": "1.6.0-alpha.2",
           "publishTimestamp": 1796308669,
