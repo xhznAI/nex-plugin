@@ -834,6 +834,36 @@
       },
       "versions": [
         {
+          "version": "0.4.10-alpha.3",
+          "publishTimestamp": 1796900352,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
+        {
+          "version": "0.4.10-alpha.2",
+          "publishTimestamp": 1796869280,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
+        {
+          "version": "0.4.10-alpha.1",
+          "publishTimestamp": 1796833910,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
+        {
           "version": "0.4.9",
           "publishTimestamp": 1796787155,
           "source": {
@@ -2893,6 +2923,36 @@
       },
       "versions": [
         {
+          "version": "1.0.6",
+          "publishTimestamp": 1796895162,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
+        {
+          "version": "1.0.5",
+          "publishTimestamp": 1796826170,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
+        {
+          "version": "1.0.4",
+          "publishTimestamp": 1796817693,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
+        {
           "version": "1.0.3",
           "publishTimestamp": 1796813507,
           "source": {
@@ -4624,12 +4684,22 @@
         "en": "Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box.",
         "zh": "面向 DeepSeek Harness 的可组合视图上下文。来源与策略可插拔，开箱即用提供分层记忆与自进化技能。"
       },
-      "icon": "https://cdn.jsdelivr.net/npm/dsh-mnemon@0.5.64/docs/assets/icon.svg",
+      "icon": "https://cdn.jsdelivr.net/npm/dsh-mnemon@0.5.65/docs/assets/icon.svg",
       "homepage": "https://github.com/omdsh-dev/dsh-mnemon#readme",
       "repository": {
         "url": "https://github.com/omdsh-dev/dsh-mnemon"
       },
       "versions": [
+        {
+          "version": "0.5.65",
+          "publishTimestamp": 1796840529,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0"
+          }
+        },
         {
           "version": "0.5.64",
           "publishTimestamp": 1796755101,
