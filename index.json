@@ -317,13 +317,21 @@
         "en": "An AI study partner for math and computer-science subjects: plan a route, then learn and practise one lesson at a time, with lesson pages rendered on demand in the reader.",
         "zh": "面向数学与计算机科目的 AI 学习搭档：先定路线，再一节一节地讲与练，课件在阅读端按需渲染。"
       },
-      "icon": "https://cdn.jsdelivr.net/npm/@yunmiao/studymate@2.1.0/docs/images/icon.png",
+      "icon": "https://cdn.jsdelivr.net/npm/@yunmiao/studymate@2.2.0/docs/images/icon.png",
       "author": "Cattofu",
       "homepage": "https://github.com/Miaotofu01/Study-Mate#readme",
       "repository": {
         "url": "https://github.com/Miaotofu01/Study-Mate"
       },
       "versions": [
+        {
+          "version": "2.2.0",
+          "publishTimestamp": 1797438830,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {}
+        },
         {
           "version": "2.1.0",
           "publishTimestamp": 1795621786,
@@ -470,12 +478,20 @@
         "en": "Describe a small game, play it in the right sidebar, and swap its art for your own generated assets.",
         "zh": "说一句话做出能玩的小游戏，在右栏试玩，再换上你自己生成的美术。"
       },
-      "icon": "https://cdn.jsdelivr.net/npm/@zseven-w/dsh-game-studio@0.1.0-rc.10/icon.svg",
+      "icon": "https://cdn.jsdelivr.net/npm/@zseven-w/dsh-game-studio@0.1.0-rc.11/icon.svg",
       "homepage": "https://github.com/ZSeven-W/dsh-game-studio#readme",
       "repository": {
         "url": "https://github.com/ZSeven-W/dsh-game-studio"
       },
       "versions": [
+        {
+          "version": "0.1.0-rc.11",
+          "publishTimestamp": 1797440103,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {}
+        },
         {
           "version": "0.1.0-rc.10",
           "publishTimestamp": 1796996551,
@@ -3152,7 +3168,7 @@
         "en": "dsh-free-search"
       },
       "description": {
-        "en": "Free web search for DeepSeek Harness: 46 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/"
+        "en": "Free web search for DeepSeek Harness: 36 built-in engines (18 keyless + 18 keyed) plus 10 optional extension engines (brave, outcrawl, tinyfish, jina, baidu, kimi, aliyun, openai, gemini, claude), with auto routing, fallback, toolbox mode, web settings UI"
       },
       "icon": "https://avatars.githubusercontent.com/u/175344510?v=4",
       "homepage": "https://github.com/DDDMUC/dsh-free-search#readme",
@@ -3160,6 +3176,26 @@
         "url": "https://github.com/DDDMUC/dsh-free-search"
       },
       "versions": [
+        {
+          "version": "1.3.3",
+          "publishTimestamp": 1797453170,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
+        {
+          "version": "1.3.2",
+          "publishTimestamp": 1797435253,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
         {
           "version": "1.3.1",
           "publishTimestamp": 1797417210,
@@ -5064,12 +5100,22 @@
         "en": "Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box.",
         "zh": "面向 DeepSeek Harness 的可组合视图上下文。来源与策略可插拔，开箱即用提供分层记忆与自进化技能。"
       },
-      "icon": "https://cdn.jsdelivr.net/npm/dsh-mnemon@0.5.69/docs/assets/icon.svg",
+      "icon": "https://cdn.jsdelivr.net/npm/dsh-mnemon@0.5.70/docs/assets/icon.svg",
       "homepage": "https://github.com/omdsh-dev/dsh-mnemon#readme",
       "repository": {
         "url": "https://github.com/omdsh-dev/dsh-mnemon"
       },
       "versions": [
+        {
+          "version": "0.5.70",
+          "publishTimestamp": 1797446306,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+          }
+        },
         {
           "version": "0.5.69",
           "publishTimestamp": 1797359592,
@@ -6221,13 +6267,23 @@
         "en": "Core component: connects to the local Zotero library. In chat, the agent searches library items, locates source passages, checks reference lists against the library, and exports citations; the Literature Trail at the top of the session records search criteria, source passages, and exports. Write access must be enabled in settings, and each submission requires session approval.",
         "zh": "插件主体：连接本机 Zotero 文献库。Agent 在对话中检索条目、定位原文片段、核对参考文献并导出引用；会话顶部的文献轨迹记录查询条件、出处与导出结果。写入需在设置中开启，每次提交前经会话审批。"
       },
-      "icon": "https://cdn.jsdelivr.net/npm/dsh-zotero@1.6.0/docs/images/icon.png",
+      "icon": "https://cdn.jsdelivr.net/npm/dsh-zotero@1.6.1/docs/images/icon.png",
       "author": "Wenjie Xu",
       "homepage": "https://github.com/Vncntvx/dsh-zotero#readme",
       "repository": {
         "url": "https://github.com/Vncntvx/dsh-zotero"
       },
       "versions": [
+        {
+          "version": "1.6.1",
+          "publishTimestamp": 1797434073,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.3 <0.4.0-0"
+          }
+        },
         {
           "version": "1.6.0",
           "publishTimestamp": 1797254018,
