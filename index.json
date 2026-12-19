@@ -797,6 +797,16 @@
       },
       "versions": [
         {
+          "version": "0.3.0",
+          "publishTimestamp": 1797579310,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <1.0.0-0"
+          }
+        },
+        {
           "version": "0.2.0",
           "publishTimestamp": 1795514013,
           "source": {
@@ -875,6 +885,26 @@
         "directory": "ds-bot"
       },
       "versions": [
+        {
+          "version": "0.4.14-alpha.4",
+          "publishTimestamp": 1797647681,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
+        {
+          "version": "0.4.14-alpha.3",
+          "publishTimestamp": 1797591769,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
         {
           "version": "0.4.14-alpha.2",
           "publishTimestamp": 1797560850,
@@ -5138,12 +5168,22 @@
         "en": "Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box.",
         "zh": "面向 DeepSeek Harness 的可组合视图上下文。来源与策略可插拔，开箱即用提供分层记忆与自进化技能。"
       },
-      "icon": "https://cdn.jsdelivr.net/npm/dsh-mnemon@0.5.71/docs/assets/icon.svg",
+      "icon": "https://cdn.jsdelivr.net/npm/dsh-mnemon@0.5.72/docs/assets/icon.svg",
       "homepage": "https://github.com/omdsh-dev/dsh-mnemon#readme",
       "repository": {
         "url": "https://github.com/omdsh-dev/dsh-mnemon"
       },
       "versions": [
+        {
+          "version": "0.5.72",
+          "publishTimestamp": 1797618873,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+          }
+        },
         {
           "version": "0.5.71",
           "publishTimestamp": 1797532434,
