@@ -188,6 +188,16 @@
       },
       "versions": [
         {
+          "version": "3.1.5",
+          "publishTimestamp": 1797662767,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.3.0-rc.1"
+          }
+        },
+        {
           "version": "3.1.0",
           "publishTimestamp": 1797127268,
           "source": {
@@ -294,6 +304,11 @@
           "integration"
         ],
         "keywords": [
+          "ofm",
+          "llm-gateway",
+          "openai-compatible",
+          "desktop-app",
+          "self-hosted",
           "dsh",
           "dsh-plugin",
           "free-model",
@@ -610,7 +625,6 @@
       "description": {
         "en": "Preview, inspect, and edit real .op OpenPencil design documents inside DSH conversations — headless rendering, a read-only canvas, and a managed editor."
       },
-      "icon": "https://avatars.githubusercontent.com/u/218180147?v=4",
       "homepage": "https://github.com/ZSeven-W/openpencil#readme",
       "repository": {
         "url": "https://github.com/ZSeven-W/openpencil",
@@ -885,6 +899,36 @@
         "directory": "ds-bot"
       },
       "versions": [
+        {
+          "version": "0.4.15-alpha.2",
+          "publishTimestamp": 1797733928,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
+        {
+          "version": "0.4.15-alpha.1",
+          "publishTimestamp": 1797679280,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
+        {
+          "version": "0.4.14",
+          "publishTimestamp": 1797671006,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
         {
           "version": "0.4.14-alpha.4",
           "publishTimestamp": 1797647681,
@@ -3234,6 +3278,16 @@
         "url": "https://github.com/DDDMUC/dsh-free-search"
       },
       "versions": [
+        {
+          "version": "1.3.5",
+          "publishTimestamp": 1797685177,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
         {
           "version": "1.3.4",
           "publishTimestamp": 1797528881,
