@@ -900,6 +900,36 @@
       },
       "versions": [
         {
+          "version": "0.4.16-alpha.6",
+          "publishTimestamp": 1797993233,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
+        {
+          "version": "0.4.16-alpha.5",
+          "publishTimestamp": 1797950230,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
+        {
+          "version": "0.4.16-alpha.4",
+          "publishTimestamp": 1797936979,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
+        {
           "version": "0.4.16-alpha.3",
           "publishTimestamp": 1797906247,
           "source": {
@@ -1489,13 +1519,23 @@
         "en": "DeepSeek Harness officially recommended context insight and management plugin provides a context browser, context trends, a multi-agent collaboration view, key context event insights, cross-session statistics, and tool call and command activity, giving you a complete picture of context composition, token usage, and evolution.",
         "zh": "DeepSeek Harness官方推荐的上下文洞察与管理插件：提供上下文浏览器、上下文趋势、多Agent协作视图、关键上下文事件透视、跨会话统计，以及工具调用与命令动态，全面掌握上下文构成、Token使用与演变。"
       },
-      "icon": "https://cdn.jsdelivr.net/npm/dsh-context@0.99.0/icon.svg",
+      "icon": "https://cdn.jsdelivr.net/npm/dsh-context@0.99.1/icon.svg",
       "author": "bowenliang123",
       "homepage": "https://github.com/bowenliang123/dsh-context",
       "repository": {
         "url": "https://github.com/bowenliang123/dsh-context"
       },
       "versions": [
+        {
+          "version": "0.99.1",
+          "publishTimestamp": 1798004741,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.2"
+          }
+        },
         {
           "version": "0.99.0",
           "publishTimestamp": 1797903932,
@@ -3348,6 +3388,36 @@
         "url": "https://github.com/DDDMUC/dsh-free-search"
       },
       "versions": [
+        {
+          "version": "1.4.4",
+          "publishTimestamp": 1797971178,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
+        {
+          "version": "1.4.3",
+          "publishTimestamp": 1797947604,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
+        {
+          "version": "1.4.2",
+          "publishTimestamp": 1797936187,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
+        },
         {
           "version": "1.4.1",
           "publishTimestamp": 1797883846,
@@ -5322,12 +5392,32 @@
         "en": "Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box.",
         "zh": "面向 DeepSeek Harness 的可组合视图上下文。来源与策略可插拔，开箱即用提供分层记忆与自进化技能。"
       },
-      "icon": "https://cdn.jsdelivr.net/npm/dsh-mnemon@0.5.72/docs/assets/icon.svg",
+      "icon": "https://cdn.jsdelivr.net/npm/dsh-mnemon@1.0.0/docs/assets/icon.svg",
       "homepage": "https://github.com/omdsh-dev/dsh-mnemon#readme",
       "repository": {
         "url": "https://github.com/omdsh-dev/dsh-mnemon"
       },
       "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798001801,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+          }
+        },
+        {
+          "version": "0.5.73",
+          "publishTimestamp": 1797965224,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+          }
+        },
         {
           "version": "0.5.72",
           "publishTimestamp": 1797618873,
