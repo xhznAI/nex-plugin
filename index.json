@@ -362,13 +362,21 @@
         "en": "An AI study partner for math and computer-science subjects: plan a route, then learn and practise one lesson at a time, with lesson pages rendered on demand in the reader.",
         "zh": "面向数学与计算机科目的 AI 学习搭档：先定路线，再一节一节地讲与练，课件在阅读端按需渲染。"
       },
-      "icon": "https://cdn.jsdelivr.net/npm/@yunmiao/studymate@2.2.0/docs/images/icon.png",
+      "icon": "https://cdn.jsdelivr.net/npm/@yunmiao/studymate@2.2.1/docs/images/icon.png",
       "author": "Cattofu",
       "homepage": "https://github.com/Miaotofu01/Study-Mate#readme",
       "repository": {
         "url": "https://github.com/Miaotofu01/Study-Mate"
       },
       "versions": [
+        {
+          "version": "2.2.1",
+          "publishTimestamp": 1798447186,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {}
+        },
         {
           "version": "2.2.0",
           "publishTimestamp": 1797438830,
@@ -929,6 +937,26 @@
         "directory": "ds-bot"
       },
       "versions": [
+        {
+          "version": "0.5.0-alpha.2",
+          "publishTimestamp": 1798511977,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-rc.1"
+          }
+        },
+        {
+          "version": "0.5.0-alpha.1",
+          "publishTimestamp": 1798466522,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-rc.1"
+          }
+        },
         {
           "version": "0.4.16-alpha.14",
           "publishTimestamp": 1798425518,
@@ -1629,13 +1657,23 @@
         "en": "DeepSeek Harness officially recommended context insight and management plugin provides a context browser, context trends, a multi-agent collaboration view, key context event insights, cross-session statistics, and tool call and command activity, giving you a complete picture of context composition, token usage, and evolution.",
         "zh": "DeepSeek Harness官方推荐的上下文洞察与管理插件：提供上下文浏览器、上下文趋势、多Agent协作视图、关键上下文事件透视、跨会话统计，以及工具调用与命令动态，全面掌握上下文构成、Token使用与演变。"
       },
-      "icon": "https://cdn.jsdelivr.net/npm/dsh-context@0.101.1/icon.svg",
+      "icon": "https://cdn.jsdelivr.net/npm/dsh-context@0.101.2/icon.svg",
       "author": "bowenliang123",
       "homepage": "https://github.com/bowenliang123/dsh-context",
       "repository": {
         "url": "https://github.com/bowenliang123/dsh-context"
       },
       "versions": [
+        {
+          "version": "0.101.2",
+          "publishTimestamp": 1798444158,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.5 || >=0.4.0-rc.1"
+          }
+        },
         {
           "version": "0.101.1",
           "publishTimestamp": 1798385827,
@@ -3533,11 +3571,52 @@
         "en": "Free web search for DeepSeek Harness: 39 built-in engines (21 keyless + 18 keyed) plus 11 optional extension engines (webz, brave, outcrawl, tinyfish, jina, baidu, kimi, aliyun, openai, gemini, claude), with auto routing, fallback, toolbox mode, image sea"
       },
       "icon": "https://avatars.githubusercontent.com/u/175344510?v=4",
+      "author": "暮迟",
       "homepage": "https://github.com/DDDMUC/dsh-free-search#readme",
       "repository": {
         "url": "https://github.com/DDDMUC/dsh-free-search"
       },
       "versions": [
+        {
+          "version": "1.7.1",
+          "publishTimestamp": 1798516330,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.5.0-0"
+          }
+        },
+        {
+          "version": "1.7.0",
+          "publishTimestamp": 1798453767,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.5.0-0"
+          }
+        },
+        {
+          "version": "1.6.10",
+          "publishTimestamp": 1798446609,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.5.0-0"
+          }
+        },
+        {
+          "version": "1.6.9",
+          "publishTimestamp": 1798440474,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.5.0-0"
+          }
+        },
         {
           "version": "1.6.8",
           "publishTimestamp": 1798436915,
@@ -5742,12 +5821,22 @@
         "en": "Composable, view-based context for DeepSeek Harness. Pluggable sources and strategies, with layered memory and self-evolving skills out of the box.",
         "zh": "面向 DeepSeek Harness 的可组合视图上下文。来源与策略可插拔，开箱即用提供分层记忆与自进化技能。"
       },
-      "icon": "https://cdn.jsdelivr.net/npm/dsh-mnemon@1.0.8/docs/assets/icon.svg",
+      "icon": "https://cdn.jsdelivr.net/npm/dsh-mnemon@1.0.9/docs/assets/icon.svg",
       "homepage": "https://github.com/omdsh-dev/dsh-mnemon#readme",
       "repository": {
         "url": "https://github.com/omdsh-dev/dsh-mnemon"
       },
       "versions": [
+        {
+          "version": "1.0.9",
+          "publishTimestamp": 1798483220,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0 || 0.4.0-alpha.1 || 0.4.0-rc.1"
+          }
+        },
         {
           "version": "1.0.8",
           "publishTimestamp": 1798379043,
@@ -7029,13 +7118,23 @@
         "en": "Core component: connects to the local Zotero library. In chat, the agent searches library items, locates source passages, checks reference lists against the library, and exports citations; the Literature Trail at the top of the session records search criteria, source passages, and exports. Write access must be enabled in settings, and each submission requires session approval.",
         "zh": "插件主体：连接本机 Zotero 文献库。Agent 在对话中检索条目、定位原文片段、核对参考文献并导出引用；会话顶部的文献轨迹记录查询条件、出处与导出结果。写入需在设置中开启，每次提交前经会话审批。"
       },
-      "icon": "https://cdn.jsdelivr.net/npm/dsh-zotero@1.6.1/docs/images/icon.png",
+      "icon": "https://cdn.jsdelivr.net/npm/dsh-zotero@1.7.0/docs/images/icon.png",
       "author": "Wenjie Xu",
       "homepage": "https://github.com/Vncntvx/dsh-zotero#readme",
       "repository": {
         "url": "https://github.com/Vncntvx/dsh-zotero"
       },
       "versions": [
+        {
+          "version": "1.7.0",
+          "publishTimestamp": 1798450263,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-rc.1"
+          }
+        },
         {
           "version": "1.6.1",
           "publishTimestamp": 1797434073,
