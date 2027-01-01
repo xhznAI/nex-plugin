@@ -188,6 +188,36 @@
       },
       "versions": [
         {
+          "version": "3.2.14",
+          "publishTimestamp": 1798746219,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.3.0-rc.1 || ^0.4.0-alpha.1 || ^0.4.1-alpha.1"
+          }
+        },
+        {
+          "version": "3.2.13",
+          "publishTimestamp": 1798714945,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.3.0-rc.1 || ^0.4.0-alpha.1 || ^0.4.1-alpha.1"
+          }
+        },
+        {
+          "version": "3.2.12",
+          "publishTimestamp": 1798707419,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.3.0-rc.1 || ^0.4.0-alpha.1 || ^0.4.1-alpha.1"
+          }
+        },
+        {
           "version": "3.2.11",
           "publishTimestamp": 1798696131,
           "source": {
@@ -891,17 +921,29 @@
     {
       "name": "agentero-dsh",
       "title": {
-        "en": "agentero-dsh"
+        "en": "Agentero",
+        "zh": "Agentero"
       },
       "description": {
-        "en": "DeepSeek Harness bundle that connects Agentero to dsh"
+        "en": "Local-first research workbench for DeepSeek Harness: paper library, notes, and PDF reader with translation and annotations.",
+        "zh": "面向 DeepSeek Harness 的本地优先科研工作台：文献库、科研笔记与支持翻译标注的 PDF 阅读器。"
       },
-      "icon": "https://avatars.githubusercontent.com/u/255312149?v=4",
+      "icon": "https://cdn.jsdelivr.net/npm/agentero-dsh@0.4.0/assets/icon.svg",
       "homepage": "https://github.com/poco-ai/Agentero",
       "repository": {
         "url": "https://github.com/poco-ai/agentero-dsh-plugin"
       },
       "versions": [
+        {
+          "version": "0.4.0",
+          "publishTimestamp": 1798705298,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.4.0-0"
+          }
+        },
         {
           "version": "0.3.0",
           "publishTimestamp": 1797579310,
@@ -968,12 +1010,23 @@
         "labels": [
           "research"
         ],
-        "keywords": []
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "agentero",
+          "research",
+          "pdf",
+          "papers",
+          "notes",
+          "citations"
+        ]
       },
       "nex": {
         "source": "agentero-dsh",
         "origin": "community",
-        "recommendation": "检索论文、阅读带出处的文献内容，确认入库并整理笔记线索。"
+        "recommendation": "检索论文、阅读带出处的文献内容，确认入库并整理笔记线索。",
+        "license": "MIT"
       }
     },
     {
@@ -991,6 +1044,26 @@
         "directory": "ds-bot"
       },
       "versions": [
+        {
+          "version": "0.5.1-alpha.1",
+          "publishTimestamp": 1798770946,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-rc.1"
+          }
+        },
+        {
+          "version": "0.5.0",
+          "publishTimestamp": 1798723616,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-rc.1"
+          }
+        },
         {
           "version": "0.5.0-alpha.5",
           "publishTimestamp": 1798684909,
@@ -1741,13 +1814,23 @@
         "en": "DeepSeek Harness officially recommended context insight and management plugin provides a context browser, context trends, a multi-agent collaboration view, key context event insights, cross-session statistics, and tool call and command activity, giving you a complete picture of context composition, token usage, and evolution.",
         "zh": "DeepSeek Harness官方推荐的上下文洞察与管理插件：提供上下文浏览器、上下文趋势、多Agent协作视图、关键上下文事件透视、跨会话统计，以及工具调用与命令动态，全面掌握上下文构成、Token使用与演变。"
       },
-      "icon": "https://cdn.jsdelivr.net/npm/dsh-context@0.102.0/icon.svg",
+      "icon": "https://cdn.jsdelivr.net/npm/dsh-context@0.103.0/icon.svg",
       "author": "bowenliang123",
       "homepage": "https://github.com/bowenliang123/dsh-context",
       "repository": {
         "url": "https://github.com/bowenliang123/dsh-context"
       },
       "versions": [
+        {
+          "version": "0.103.0",
+          "publishTimestamp": 1798709180,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.5 || >=0.4.0-rc.1"
+          }
+        },
         {
           "version": "0.102.0",
           "publishTimestamp": 1798685741,
@@ -3681,6 +3764,66 @@
         "url": "https://github.com/DDDMUC/dsh-free-search"
       },
       "versions": [
+        {
+          "version": "1.8.5",
+          "publishTimestamp": 1798780454,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.5.0-0"
+          }
+        },
+        {
+          "version": "1.8.4",
+          "publishTimestamp": 1798741434,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.5.0-0"
+          }
+        },
+        {
+          "version": "1.8.3",
+          "publishTimestamp": 1798732900,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.5.0-0"
+          }
+        },
+        {
+          "version": "1.8.2",
+          "publishTimestamp": 1798722430,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.5.0-0"
+          }
+        },
+        {
+          "version": "1.8.1",
+          "publishTimestamp": 1798712944,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.5.0-0"
+          }
+        },
+        {
+          "version": "1.8.0",
+          "publishTimestamp": 1798698067,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.5.0-0"
+          }
+        },
         {
           "version": "1.7.10",
           "publishTimestamp": 1798687449,
